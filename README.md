@@ -1,4 +1,4 @@
-# CollabBoard - Real-time Collaborative Whiteboard
+# LuminaBoard - Real-time Collaborative Whiteboard
 
 A real-time collaborative whiteboard application built on the Internet Computer with React and Motoko.
 
